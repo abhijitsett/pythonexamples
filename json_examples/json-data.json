@@ -1,0 +1,15 @@
+{
+    "address": {
+        "city": "Hyderabad",
+        "country": "India"
+    },
+    "balance": null,
+    "id": 101,
+    "is_active": true,
+    "skills": [
+        "Python",
+        "AWS",
+        "Terraform"
+    ],
+    "username": "alex_dev"
+}
